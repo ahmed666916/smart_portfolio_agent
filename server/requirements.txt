@@ -1,0 +1,7 @@
+flask
+vertexai
+google-cloud-aiplatform
+yfinance
+matplotlib
+pandas
+numpy
